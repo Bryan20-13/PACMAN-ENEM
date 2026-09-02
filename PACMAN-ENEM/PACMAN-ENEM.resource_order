@@ -3,7 +3,7 @@
     {"name":"Objeto","order":1,"path":"folders/Objeto.yy",},
   ],
   "ResourceOrderSettings":[
-    {"name":"OPlayer","order":1,"path":"objects/OPlayer/OPlayer.yy",},
+    {"name":"Oparede","order":1,"path":"objects/Oparede/Oparede.yy",},
     {"name":"Sprite22","order":1,"path":"sprites/Sprite22/Sprite22.yy",},
     {"name":"vilao1","order":2,"path":"sprites/vilao1/vilao1.yy",},
     {"name":"vilao2","order":3,"path":"sprites/vilao2/vilao2.yy",},
