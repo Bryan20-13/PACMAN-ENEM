@@ -1,6 +1,6 @@
 #region Comandos para mover o Personagem
 
-var velocidade = 2;
+var velocidade = 1;
 key_up = keyboard_check(ord("W"))
 key_left = keyboard_check(ord("A"))
 key_right = keyboard_check(ord("D"))

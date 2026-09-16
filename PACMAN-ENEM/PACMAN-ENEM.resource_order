@@ -6,6 +6,7 @@
     {"name":"OPlayer","order":1,"path":"objects/OPlayer/OPlayer.yy",},
     {"name":"Room2","order":1,"path":"rooms/Room2/Room2.yy",},
     {"name":"Sprite22","order":1,"path":"sprites/Sprite22/Sprite22.yy",},
+    {"name":"Sprite23","order":2,"path":"sprites/Sprite23/Sprite23.yy",},
     {"name":"vilao1","order":2,"path":"sprites/vilao1/vilao1.yy",},
     {"name":"vilao2","order":3,"path":"sprites/vilao2/vilao2.yy",},
     {"name":"vilao3","order":4,"path":"sprites/vilao3/vilao3.yy",},

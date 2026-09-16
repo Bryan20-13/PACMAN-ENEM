@@ -24,7 +24,12 @@
   "physicsRestitution":0.1,
   "physicsSensor":false,
   "physicsShape":1,
-  "physicsShapePoints":[],
+  "physicsShapePoints":[
+    {"x":6.0,"y":0.0,},
+    {"x":12.0,"y":0.0,},
+    {"x":12.0,"y":22.0,},
+    {"x":6.0,"y":22.0,},
+  ],
   "physicsStartAwake":true,
   "properties":[],
   "resourceType":"GMObject",
