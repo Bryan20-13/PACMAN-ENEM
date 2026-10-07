@@ -1,10 +1,12 @@
 {
   "FolderOrderSettings":[
+    {"name":"DB","order":3,"path":"folders/DB.yy",},
     {"name":"Objeto","order":1,"path":"folders/Objeto.yy",},
   ],
   "ResourceOrderSettings":[
     {"name":"OPlayer","order":1,"path":"objects/OPlayer/OPlayer.yy",},
     {"name":"Room2","order":1,"path":"rooms/Room2/Room2.yy",},
+    {"name":"db","order":4,"path":"scripts/db/db.yy",},
     {"name":"gentle_forest_v02","order":22,"path":"sprites/gentle_forest_v02/gentle_forest_v02.yy",},
     {"name":"spr_box","order":4,"path":"sprites/spr_box/spr_box.yy",},
     {"name":"spr_enemy1","order":9,"path":"sprites/spr_enemy1/spr_enemy1.yy",},
