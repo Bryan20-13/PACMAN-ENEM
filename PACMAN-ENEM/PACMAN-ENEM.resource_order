@@ -5,7 +5,10 @@
   "ResourceOrderSettings":[
     {"name":"OPlayer","order":1,"path":"objects/OPlayer/OPlayer.yy",},
     {"name":"Room2","order":1,"path":"rooms/Room2/Room2.yy",},
+    {"name":"Room3","order":2,"path":"rooms/Room3/Room3.yy",},
+    {"name":"Room4","order":4,"path":"rooms/Room4/Room4.yy",},
     {"name":"gentle_forest_v02","order":22,"path":"sprites/gentle_forest_v02/gentle_forest_v02.yy",},
+    {"name":"IMAGEM002","order":25,"path":"sprites/IMAGEM002/IMAGEM002.yy",},
     {"name":"spr_box","order":4,"path":"sprites/spr_box/spr_box.yy",},
     {"name":"spr_enemy1","order":9,"path":"sprites/spr_enemy1/spr_enemy1.yy",},
     {"name":"spr_enemy2","order":8,"path":"sprites/spr_enemy2/spr_enemy2.yy",},
@@ -27,6 +30,12 @@
     {"name":"vilao1","order":18,"path":"sprites/vilao1/vilao1.yy",},
     {"name":"vilao2","order":19,"path":"sprites/vilao2/vilao2.yy",},
     {"name":"vilao3","order":20,"path":"sprites/vilao3/vilao3.yy",},
+    {"name":"TILESET02","order":24,"path":"tilesets/TILESET02/TILESET02.yy",},
     {"name":"TileSet1","order":21,"path":"tilesets/TileSet1/TileSet1.yy",},
+    {"name":"TileSet2","order":3,"path":"tilesets/TileSet2/TileSet2.yy",},
+    {"name":"TileSet3","order":3,"path":"tilesets/TileSet3/TileSet3.yy",},
+    {"name":"TileSet4","order":4,"path":"tilesets/TileSet4/TileSet4.yy",},
+    {"name":"TileSet5","order":23,"path":"tilesets/TileSet5/TileSet5.yy",},
+    {"name":"TileSet7","order":26,"path":"tilesets/TileSet7/TileSet7.yy",},
   ],
 }
