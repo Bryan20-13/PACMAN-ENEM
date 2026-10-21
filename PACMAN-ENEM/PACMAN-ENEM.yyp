@@ -27,6 +27,7 @@
     {"id":{"name":"Oparede","path":"objects/Oparede/Oparede.yy",},},
     {"id":{"name":"OPlayer","path":"objects/OPlayer/OPlayer.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"Room2","path":"rooms/Room2/Room2.yy",},},
     {"id":{"name":"spr_box","path":"sprites/spr_box/spr_box.yy",},},
     {"id":{"name":"spr_enemy1","path":"sprites/spr_enemy1/spr_enemy1.yy",},},
     {"id":{"name":"spr_enemy2","path":"sprites/spr_enemy2/spr_enemy2.yy",},},
@@ -48,11 +49,15 @@
     {"id":{"name":"vilao1","path":"sprites/vilao1/vilao1.yy",},},
     {"id":{"name":"vilao2","path":"sprites/vilao2/vilao2.yy",},},
     {"id":{"name":"vilao3","path":"sprites/vilao3/vilao3.yy",},},
+    {"id":{"name":"TileSet1","path":"tilesets/TileSet1/TileSet1.yy",},},
+    {"id":{"name":"Timeline1","path":"timelines/Timeline1/Timeline1.yy",},},
+    {"id":{"name":"Timeline2","path":"timelines/Timeline2/Timeline2.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"Room2","path":"rooms/Room2/Room2.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
