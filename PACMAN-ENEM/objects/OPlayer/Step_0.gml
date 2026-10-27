@@ -1,62 +1,88 @@
-#region Comandos para mover o Personagem
+#region Movimento
 
-var velocidade = 2;
-key_up = keyboard_check(ord("W"))
-key_left = keyboard_check(ord("A"))
-key_right = keyboard_check(ord("D"))
-key_down = keyboard_check(ord("S"))
+key_up    = keyboard_check(ord("W"));
+key_left  = keyboard_check(ord("A"));
+key_right = keyboard_check(ord("D"));
+key_down  = keyboard_check(ord("S"));
 
-var key = key_left -  key_right != 0 || key_down - key_up!=0;
+var h = key_right - key_left;
+var v = key_down - key_up;
 
-dir= point_direction(0,0, key_right - key_left, key_down - key_up);
-
-velh = lengthdir_x(velc * key,dir);
-velv = lengthdir_y(velc * key,dir);
-
-if(place_meeting(x+velh,y,Oparede)){
-	while(!place_meeting(x+sign(velh),y,Oparede)){
-		x = x + sign(velh);
-	}
-	velh = 0;
+// Não permite diagonal
+if (h != 0)
+{
+    v = 0;
 }
 
-x+=velh;
+velc = 2;
 
-if(place_meeting(x,y+velv,Oparede)){
-	while(!place_meeting(x,y+sign(velv),Oparede)){
-		y = y + sign(velv);
-	}
-	velv = 0;
+// ==========================
+// MOVIMENTO HORIZONTAL
+// ==========================
+
+if (h != 0)
+{
+    repeat (velc)
+    {
+        if (!place_meeting(x + h, y, Oparede))
+        {
+            x += h;
+        }
+        else
+        {
+            break;
+        }
+    }
 }
-y+=velv;
+
+
+// ==========================
+// MOVIMENTO VERTICAL
+// ==========================
+
+if (v != 0)
+{
+    repeat (velc)
+    {
+        if (!place_meeting(x, y + v, Oparede))
+        {
+            y += v;
+        }
+        else
+        {
+            break;
+        }
+    }
+}
 
 #endregion
 
-#region Animação da Movimentação
-//sprites
-if(dir == 90){
-	sprite_index = spr_player_walk_up;
-}
-if(dir == 180){
-	sprite_index = spr_player_walk_left;
-}
-if(dir == 0){
-	sprite_index = spr_player_walk_right;
-}
-if(dir == 270){
-	sprite_index = spr_player_walk_down;
-}
-if(key == 0){
-	sprite_index = spr_player_idle_down;
-}
 
-show_debug_message(dir)
+#region Animação
+
+if (h > 0)
+{
+    dir = 0;
+    sprite_index = spr_player_walk_right;
+}
+else if (h < 0)
+{
+    dir = 180;
+    sprite_index = spr_player_walk_left;
+}
+else if (v < 0)
+{
+    dir = 90;
+    sprite_index = spr_player_walk_up;
+}
+else if (v > 0)
+{
+    dir = 270;
+    sprite_index = spr_player_walk_down;
+}
+else
+{
+    sprite_index = spr_player_idle_down;
+}
 
 #endregion
-
-
-
-
-
-
-

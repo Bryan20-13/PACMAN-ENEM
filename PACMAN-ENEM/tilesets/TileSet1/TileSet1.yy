@@ -8,6 +8,7 @@
     "TileSerialiseData":[],
   },
   "name":"TileSet1",
+<<<<<<< HEAD
   "out_columns":4,
   "out_tilehborder":2,
   "out_tilevborder":2,
@@ -18,6 +19,21 @@
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",
   "spriteId":null,
+=======
+  "out_columns":16,
+  "out_tilehborder":2,
+  "out_tilevborder":2,
+  "parent":{
+    "name":"Sprites",
+    "path":"folders/Sprites.yy",
+  },
+  "resourceType":"GMTileSet",
+  "resourceVersion":"2.0",
+  "spriteId":{
+    "name":"gentle_forest_v02",
+    "path":"sprites/gentle_forest_v02/gentle_forest_v02.yy",
+  },
+>>>>>>> 33636c0cc65265816379eb806558eb032740449e
   "spriteNoExport":false,
   "textureGroupId":{
     "name":"Default",
@@ -31,5 +47,9 @@
   "tileWidth":16,
   "tilexoff":0,
   "tileyoff":0,
+<<<<<<< HEAD
   "tile_count":16,
+=======
+  "tile_count":256,
+>>>>>>> 33636c0cc65265816379eb806558eb032740449e
 }
