@@ -46,14 +46,47 @@ if(dir == 0){
 if(dir == 270){
 	sprite_index = spr_player_walk_down;
 }
-if(key == 0){
-	sprite_index = spr_player_idle_down;
-}
+
 
 show_debug_message(dir)
 
 #endregion
 
+// Colisão com a Saída A
+if (place_meeting(x, y, OsaidaA)) {
+    if (Oquiz.resposta_correta == "A") {
+        room_goto(Oquiz.proxima_sala);
+    } else {
+        room_restart();
+    }
+}
+
+// Colisão com a Saída B
+if (place_meeting(x, y, OsaidaB)) {
+    if (Oquiz.resposta_correta == "B") {
+        room_goto(Oquiz.proxima_sala);
+    } else {
+        room_restart();
+    }
+}
+
+// Colisão com a Saída C
+if (place_meeting(x, y, OsaidaC)) {
+    if (Oquiz.resposta_correta == "C") {
+        room_goto(Oquiz.proxima_sala);
+    } else {
+        room_restart();
+    }
+}
+
+// Colisão com a Saída D
+if (place_meeting(x, y, OsaidaD)) {
+    if (Oquiz.resposta_correta == "D") {
+        room_goto(Oquiz.proxima_sala);
+    } else {
+        room_restart();
+    }
+}
 
 
 
