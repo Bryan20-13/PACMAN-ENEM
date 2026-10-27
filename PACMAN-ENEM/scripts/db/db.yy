@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"db",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"db",
+  "parent":{
+    "name":"PACMAN-ENEM",
+    "path":"PACMAN-ENEM.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
