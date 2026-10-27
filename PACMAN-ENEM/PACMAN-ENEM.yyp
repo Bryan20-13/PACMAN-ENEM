@@ -402,15 +402,13 @@
     {"id":{"name":"OPlayer","path":"objects/OPlayer/OPlayer.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"Room2","path":"rooms/Room2/Room2.yy",},},
-<<<<<<< HEAD
-=======
     {"id":{"name":"Room3","path":"rooms/Room3/Room3.yy",},},
     {"id":{"name":"Room4","path":"rooms/Room4/Room4.yy",},},
     {"id":{"name":"Room5","path":"rooms/Room5/Room5.yy",},},
+    {"id":{"name":"Room6","path":"rooms/Room6/Room6.yy",},},
     {"id":{"name":"db","path":"scripts/db/db.yy",},},
     {"id":{"name":"gentle_forest_v02","path":"sprites/gentle_forest_v02/gentle_forest_v02.yy",},},
     {"id":{"name":"IMAGEM002","path":"sprites/IMAGEM002/IMAGEM002.yy",},},
->>>>>>> 33636c0cc65265816379eb806558eb032740449e
     {"id":{"name":"spr_box","path":"sprites/spr_box/spr_box.yy",},},
     {"id":{"name":"spr_enemy1","path":"sprites/spr_enemy1/spr_enemy1.yy",},},
     {"id":{"name":"spr_enemy2","path":"sprites/spr_enemy2/spr_enemy2.yy",},},
@@ -433,11 +431,6 @@
     {"id":{"name":"vilao1","path":"sprites/vilao1/vilao1.yy",},},
     {"id":{"name":"vilao2","path":"sprites/vilao2/vilao2.yy",},},
     {"id":{"name":"vilao3","path":"sprites/vilao3/vilao3.yy",},},
-<<<<<<< HEAD
-    {"id":{"name":"TileSet1","path":"tilesets/TileSet1/TileSet1.yy",},},
-    {"id":{"name":"Timeline1","path":"timelines/Timeline1/Timeline1.yy",},},
-    {"id":{"name":"Timeline2","path":"timelines/Timeline2/Timeline2.yy",},},
-=======
     {"id":{"name":"TILESET02","path":"tilesets/TILESET02/TILESET02.yy",},},
     {"id":{"name":"TileSet1","path":"tilesets/TileSet1/TileSet1.yy",},},
     {"id":{"name":"TileSet2","path":"tilesets/TileSet2/TileSet2.yy",},},
@@ -445,19 +438,16 @@
     {"id":{"name":"TileSet4","path":"tilesets/TileSet4/TileSet4.yy",},},
     {"id":{"name":"TileSet5","path":"tilesets/TileSet5/TileSet5.yy",},},
     {"id":{"name":"TileSet7","path":"tilesets/TileSet7/TileSet7.yy",},},
->>>>>>> 33636c0cc65265816379eb806558eb032740449e
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"roomId":{"name":"Room2","path":"rooms/Room2/Room2.yy",},},
-<<<<<<< HEAD
-=======
     {"roomId":{"name":"Room3","path":"rooms/Room3/Room3.yy",},},
     {"roomId":{"name":"Room4","path":"rooms/Room4/Room4.yy",},},
     {"roomId":{"name":"Room5","path":"rooms/Room5/Room5.yy",},},
->>>>>>> 33636c0cc65265816379eb806558eb032740449e
+    {"roomId":{"name":"Room6","path":"rooms/Room6/Room6.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
