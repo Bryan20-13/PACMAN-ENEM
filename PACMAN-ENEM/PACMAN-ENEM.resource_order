@@ -1,4 +1,8 @@
 {
   "FolderOrderSettings":[],
-  "ResourceOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"SprSaidaB","order":1,"path":"sprites/SprSaidaB/SprSaidaB.yy",},
+    {"name":"SprSaidaC","order":2,"path":"sprites/SprSaidaC/SprSaidaC.yy",},
+    {"name":"SprSaidaD","order":3,"path":"sprites/SprSaidaD/SprSaidaD.yy",},
+  ],
 }
