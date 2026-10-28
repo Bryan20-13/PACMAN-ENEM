@@ -1,4 +1,17 @@
 {
   "FolderOrderSettings":[],
-  "ResourceOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"Room1","order":6,"path":"rooms/Room1/Room1.yy",},
+    {"name":"Room2","order":1,"path":"rooms/Room2/Room2.yy",},
+    {"name":"Room4","order":5,"path":"rooms/Room4/Room4.yy",},
+    {"name":"Room5","order":2,"path":"rooms/Room5/Room5.yy",},
+    {"name":"Room6","order":3,"path":"rooms/Room6/Room6.yy",},
+    {"name":"Room7","order":7,"path":"rooms/Room7/Room7.yy",},
+    {"name":"Room8","order":8,"path":"rooms/Room8/Room8.yy",},
+    {"name":"Room9","order":9,"path":"rooms/Room9/Room9.yy",},
+    {"name":"Sprite27","order":2,"path":"sprites/Sprite27/Sprite27.yy",},
+    {"name":"TILESET001","order":1,"path":"sprites/TILESET001/TILESET001.yy",},
+    {"name":"TileSet2","order":4,"path":"tilesets/TileSet2/TileSet2.yy",},
+    {"name":"TileSet8","order":3,"path":"tilesets/TileSet8/TileSet8.yy",},
+  ],
 }
