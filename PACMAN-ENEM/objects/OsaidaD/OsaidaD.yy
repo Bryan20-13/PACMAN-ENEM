@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"SprSaida",
-    "path":"sprites/SprSaida/SprSaida.yy",
+    "name":"SprSaidaD",
+    "path":"sprites/SprSaidaD/SprSaidaD.yy",
   },
   "spriteMaskId":null,
   "visible":true,
