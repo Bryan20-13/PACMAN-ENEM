@@ -1,4 +1,6 @@
 {
   "FolderOrderSettings":[],
-  "ResourceOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"Room10","order":1,"path":"rooms/Room10/Room10.yy",},
+  ],
 }
