@@ -1,5 +1,12 @@
-// --- SISTEMA DE PAUSE E VISIBILIDADE ---
-jogo_pausado = true; // Inicia pausado ao entrar na fase para ler a pergunta
+// --- SISTEMA DE PAUSE, MENU E VISIBILIDADE ---
+tela_inicial = true; // Abre o jogo na tela de título
+jogo_pausado = true; // Mantém o personagem travado enquanto estiver no menu ou lendo a pergunta
+
+// --- SISTEMA DE VIDAS, VITÓRIA E GAME OVER ---
+vidas = 3;
+game_over = false;
+vitoria = false;
+timer_fim = 0;
 
 // --- ESTRUTURA DAS 10 PERGUNTAS (EM ORDEM CRESCENTE DE DIFICULDADE) ---
 pergunta_atual = 0;
@@ -63,6 +70,35 @@ todas_as_salas   = [Room1, Room2, Room3, Room4, Room5, Room6];
 
 randomize();
 
+// --- FUNÇÃO PARA EMBARALHAR AS ALTERNATIVAS DA PERGUNTA ATUAL ---
+function embaralhar_alternativas() {
+    var q = perguntas[pergunta_atual];
+    
+    var lista = [
+        { texto: string_delete(q.a, 1, 3), certa: (q.correta == "A") },
+        { texto: string_delete(q.b, 1, 3), certa: (q.correta == "B") },
+        { texto: string_delete(q.c, 1, 3), certa: (q.correta == "C") },
+        { texto: string_delete(q.d, 1, 3), certa: (q.correta == "D") }
+    ];
+    
+    lista = array_shuffle(lista);
+    
+    var letras = ["A", "B", "C", "D"];
+    q.a = "A) " + lista[0].texto;
+    q.b = "B) " + lista[1].texto;
+    q.c = "C) " + lista[2].texto;
+    q.d = "D) " + lista[3].texto;
+    
+    for (var i = 0; i < 4; i++) {
+        if (lista[i].certa) {
+            q.correta = letras[i];
+        }
+    }
+}
+
+// Embaralha a primeira pergunta logo ao iniciar
+embaralhar_alternativas();
+
 // --- REMOVE A SALA INICIAL DA LISTA LOGO NO COMEÇO ---
 var pos_inicial = array_get_index(salas_disponiveis, room);
 if (pos_inicial != -1) {
@@ -75,21 +111,32 @@ function sortear_proxima_sala() {
     jogo_pausado = true;
     
     if (pergunta_atual >= array_length(perguntas)) {
-        show_message("Parabéns! Você venceu todas as perguntas do ENEM!");
-        game_restart();
+        vitoria = true;
+        timer_fim = game_get_speed(gamespeed_fps) * 4;
     } else {
-        // Se todas as salas já foram jogadas, recarrega a lista
+        embaralhar_alternativas();
+
         if (array_length(salas_disponiveis) == 0) {
             array_copy(salas_disponiveis, 0, todas_as_salas, 0, array_length(todas_as_salas));
         }
 
-        // Sorteia uma das salas restantes
         var indice_sorteado = irandom(array_length(salas_disponiveis) - 1);
         var sala_sorteada = salas_disponiveis[indice_sorteado];
         
-        // Remove a sala sorteada para não se repetir nas próximas fases
         array_delete(salas_disponiveis, indice_sorteado, 1);
         
         room_goto(sala_sorteada);
+    }
+}
+
+// --- FUNÇÃO CHAMADA QUANDO O JOGADOR ERRA A RESPOSTA ---
+function perder_vida() {
+    vidas -= 1;
+    
+    if (vidas <= 0) {
+        vidas = 0;
+        game_over = true;
+        jogo_pausado = true;
+        timer_fim = game_get_speed(gamespeed_fps) * 3;
     }
 }

@@ -19,7 +19,6 @@ var v = key_down - key_up;
 
 if (h != 0) v = 0; // Impede movimento em diagonal
 
-// Dica: Mova "velc = 2;" para o evento Create se possível
 var velc = 2; 
 
 // Colisão e Movimento Horizontal
@@ -46,10 +45,9 @@ if (v != 0) {
 #endregion
 
 #region Quiz e Colisão com Saídas
-if (instance_exists(Oquiz)) {
+if (instance_exists(Oquiz) && !Oquiz.vitoria && !Oquiz.game_over) {
     var resposta_certa = Oquiz.perguntas[Oquiz.pergunta_atual].correta;
     
-    // Agrupa as saídas e suas respectivas letras para evitar repetição
     var saidas = [OsaidaA, OsaidaB, OsaidaC, OsaidaD];
     var letras = ["A", "B", "C", "D"];
     
@@ -58,11 +56,14 @@ if (instance_exists(Oquiz)) {
             if (resposta_certa == letras[i]) {
                 Oquiz.sortear_proxima_sala();
             } else {
-                // Se Oquiz for Persistent, lembre-se de resetar jogo_pausado = false no Room Start!
-                Oquiz.jogo_pausado = true; 
-                room_restart();
+                Oquiz.perder_vida();
+                
+                if (!Oquiz.game_over) {
+                    Oquiz.jogo_pausado = true;
+                    room_restart();
+                }
             }
-            exit; // Interrompe o restante do Step para evitar múltiplas colisões no mesmo frame
+            exit;
         }
     }
 }
@@ -82,7 +83,6 @@ if (h > 0) {
     dir = 270;
     sprite_index = spr_player_walk_down;
 } else {
-    // Usa a última direção registrada para escolher o sprite parado (Idle)
     switch (dir) {
         case 0:   sprite_index = spr_player_idle_right; break;
         case 180: sprite_index = spr_player_idle_left;  break;
