@@ -7,11 +7,19 @@
   "inheritLayers":false,
   "instanceCreationOrder":[
     {"name":"inst_77037DF9","path":"rooms/Room9/Room9.yy",},
+    {"name":"inst_79EA9290","path":"rooms/Room9/Room9.yy",},
+    {"name":"inst_599A1D45","path":"rooms/Room9/Room9.yy",},
+    {"name":"inst_7F2D3193","path":"rooms/Room9/Room9.yy",},
+    {"name":"inst_593F955C","path":"rooms/Room9/Room9.yy",},
   ],
   "isDnd":false,
   "layers":[
     {"$GMRInstanceLayer":"","%Name":"Instances","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_77037DF9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_77037DF9","objectId":{"name":"OPlayer","path":"objects/OPlayer/OPlayer.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":352.0,"y":320.0,},
+        {"$GMRInstance":"v4","%Name":"inst_79EA9290","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_79EA9290","objectId":{"name":"OsaidaA","path":"objects/OsaidaA/OsaidaA.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":5.0,"scaleY":1.0,"x":320.0,"y":0.0,},
+        {"$GMRInstance":"v4","%Name":"inst_599A1D45","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_599A1D45","objectId":{"name":"OsaidaB","path":"objects/OsaidaB/OsaidaB.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":7.0,"x":0.0,"y":288.0,},
+        {"$GMRInstance":"v4","%Name":"inst_7F2D3193","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7F2D3193","objectId":{"name":"OsaidaC","path":"objects/OsaidaC/OsaidaC.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":179.50981,"scaleX":5.0,"scaleY":1.0,"x":416.0,"y":768.0,},
+        {"$GMRInstance":"v4","%Name":"inst_593F955C","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_593F955C","objectId":{"name":"OsaidaD","path":"objects/OsaidaD/OsaidaD.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":179.46808,"scaleX":1.0,"scaleY":9.0,"x":768.0,"y":384.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Terrain","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Terrain","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":48,"SerialiseWidth":48,"TileCompressedData":[
           -21,148,-3,0,-25,148,-24,0,1,148,-21,0,-2,148,-24,0,1,148,-21,0,-2,148,-2,0,-5,148,-2,0,-7,148,-2,0,

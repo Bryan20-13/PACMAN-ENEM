@@ -23,10 +23,10 @@ var velc = 2;
 
 // Colisão e Movimento Horizontal
 if (h != 0) {
-    if (!place_meeting(x + h * velc, y, Oparede)) {
+    if (!place_meeting(x + h * velc, y, collision_map)) {
         x += h * velc;
     } else {
-        while (!place_meeting(x + sign(h), y, Oparede)) {
+        while (!place_meeting(x + sign(h), y, collision_map)) {
             x += sign(h);
         }
     }
@@ -34,10 +34,10 @@ if (h != 0) {
 
 // Colisão e Movimento Vertical
 if (v != 0) {
-    if (!place_meeting(x, y + v * velc, Oparede)) {
+    if (!place_meeting(x, y + v * velc, collision_map)) {
         y += v * velc;
     } else {
-        while (!place_meeting(x, y + sign(v), Oparede)) {
+        while (!place_meeting(x, y + sign(v), collision_map)) {
             y += sign(v);
         }
     }
