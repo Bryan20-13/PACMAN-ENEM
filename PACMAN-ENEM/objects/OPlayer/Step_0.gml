@@ -3,31 +3,29 @@
 // ==========================
 if (instance_exists(Oquiz) && Oquiz.jogo_pausado) {
     image_speed = 0; 
-    exit; // Não move nem checa saídas enquanto o jogo estiver pausado
+    exit;
 }
 
 image_speed = 1;
 
 #region Movimento com Colisão Precisa
-
-key_up    = keyboard_check(ord("W"));
-key_left  = keyboard_check(ord("A"));
-key_right = keyboard_check(ord("D"));
-key_down  = keyboard_check(ord("S"));
+var key_up    = keyboard_check(ord("W"));
+var key_left  = keyboard_check(ord("A"));
+var key_right = keyboard_check(ord("D"));
+var key_down  = keyboard_check(ord("S"));
 
 var h = key_right - key_left;
 var v = key_down - key_up;
 
 if (h != 0) v = 0; // Impede movimento em diagonal
 
-velc = 2;
+var velc = 2; 
 
 // Colisão e Movimento Horizontal
 if (h != 0) {
     if (!place_meeting(x + h * velc, y, collision_map)) {
         x += h * velc;
     } else {
-        // Encosta no limite exato da parede sem atravessar
         while (!place_meeting(x + sign(h), y, collision_map)) {
             x += sign(h);
         }
@@ -39,7 +37,6 @@ if (v != 0) {
     if (!place_meeting(x, y + v * velc, collision_map)) {
         y += v * velc;
     } else {
-        // Encosta no limite exato da parede sem atravessar
         while (!place_meeting(x, y + sign(v), collision_map)) {
             y += sign(v);
         }
@@ -48,46 +45,25 @@ if (v != 0) {
 #endregion
 
 #region Quiz e Colisão com Saídas
-if (instance_exists(Oquiz)) {
+if (instance_exists(Oquiz) && !Oquiz.vitoria && !Oquiz.game_over) {
     var resposta_certa = Oquiz.perguntas[Oquiz.pergunta_atual].correta;
-
-    // Checa colisão com Saída A
-    if (place_meeting(x, y, OsaidaA)) {
-        if (resposta_certa == "A") {
-            Oquiz.sortear_proxima_sala();
-        } else {
-            Oquiz.jogo_pausado = true; // Força pausar ao errar
-            room_restart();
-        }
-    }
-
-    // Checa colisão com Saída B
-    if (place_meeting(x, y, OsaidaB)) {
-        if (resposta_certa == "B") {
-            Oquiz.sortear_proxima_sala();
-        } else {
-            Oquiz.jogo_pausado = true; // Força pausar ao errar
-            room_restart();
-        }
-    }
-
-    // Checa colisão com Saída C
-    if (place_meeting(x, y, OsaidaC)) {
-        if (resposta_certa == "C") {
-            Oquiz.sortear_proxima_sala();
-        } else {
-            Oquiz.jogo_pausado = true; // Força pausar ao errar
-            room_restart();
-        }
-    }
-
-    // Checa colisão com Saída D
-    if (place_meeting(x, y, OsaidaD)) {
-        if (resposta_certa == "D") {
-            Oquiz.sortear_proxima_sala();
-        } else {
-            Oquiz.jogo_pausado = true; // Força pausar ao errar
-            room_restart();
+    
+    var saidas = [OsaidaA, OsaidaB, OsaidaC, OsaidaD];
+    var letras = ["A", "B", "C", "D"];
+    
+    for (var i = 0; i < array_length(saidas); i++) {
+        if (place_meeting(x, y, saidas[i])) {
+            if (resposta_certa == letras[i]) {
+                Oquiz.sortear_proxima_sala();
+            } else {
+                Oquiz.perder_vida();
+                
+                if (!Oquiz.game_over) {
+                    Oquiz.jogo_pausado = true;
+                    room_restart();
+                }
+            }
+            exit;
         }
     }
 }
@@ -107,7 +83,11 @@ if (h > 0) {
     dir = 270;
     sprite_index = spr_player_walk_down;
 } else {
-    sprite_index = spr_player_idle_down;
+    switch (dir) {
+        case 0:   sprite_index = spr_player_idle_right; break;
+        case 180: sprite_index = spr_player_idle_left;  break;
+        case 90:  sprite_index = spr_player_idle_up;    break;
+        case 270: sprite_index = spr_player_idle_down;  break;
+    }
 }
 #endregion
-

@@ -32,5 +32,5 @@
     "path":"sprites/SprSaidaC/SprSaidaC.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }
